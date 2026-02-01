@@ -1,0 +1,9 @@
+[package]
+name = "sand"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap_derive = "4.5.55"
+clap = "4.5.56"
+macroquad = "0.4.14"
